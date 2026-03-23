@@ -1,6 +1,6 @@
 # SBG Intro Skip
 
-Simple MelonLoader mod for Super Battle Golf that skips the main menu startup intro and goes straight to an interactive menu.
+Simple MelonLoader mod for Super Battle Golf that skips the main menu startup intro and goes straight to an interactive menu. I love the devs but the intro started getting repetative.
 
 GitHub:
 
