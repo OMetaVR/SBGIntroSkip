@@ -1,0 +1,9 @@
+{
+  "name": "SBGIntroSkip",
+  "version_number": "0.1.0",
+  "website_url": "https://github.com/OMetaVR/SBGIntroSkip",
+  "description": "Skips Super Battle Golf's main menu intro and goes straight to the menu.",
+  "dependencies": [
+    "LavaGang-MelonLoader-0.7.2"
+  ]
+}

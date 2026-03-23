@@ -1,0 +1,38 @@
+[config]
+schemaVersion = "0.0.1"
+
+[general]
+repository = "https://thunderstore.io"
+
+[package]
+namespace = "OMetaVR"
+name = "SBGIntroSkip"
+description = "Skips Super Battle Golf's main menu intro and goes straight to the menu."
+websiteUrl = "https://github.com/OMetaVR/SBGIntroSkip"
+containsNsfwContent = false
+
+[package.dependencies]
+LavaGang-MelonLoader = "0.7.2"
+
+[build]
+icon = "./icon.png"
+readme = "./README.md"
+outdir = "./artifacts/thunderstore/"
+
+[[build.copy]]
+source = "./manifest.json"
+target = "/"
+
+[[build.copy]]
+source = "./CHANGELOG.md"
+target = "/"
+
+[[build.copy]]
+source = "./bin/SBGIntroSkip.dll"
+target = "Mods/"
+
+[publish]
+communities = [ "super-battle-golf" ]
+
+[publish.categories]
+super-battle-golf = [ "mods" ]
