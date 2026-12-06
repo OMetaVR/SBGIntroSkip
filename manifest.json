@@ -1,9 +1,9 @@
 {
   "name": "SBGIntroSkip",
-  "version_number": "0.1.0",
+  "version_number": "0.2.0",
   "website_url": "https://github.com/OMetaVR/SBGIntroSkip",
-  "description": "Skips Super Battle Golf's main menu intro and goes straight to the menu.",
+  "description": "Skips Super Battle Golf's startup intro and goes straight to the main menu.",
   "dependencies": [
-    "LavaGang-MelonLoader-0.7.2"
+    "BepInEx-BepInExPack-5.4.2305"
   ]
 }

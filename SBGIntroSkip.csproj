@@ -10,39 +10,38 @@
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <OutputPath>bin/</OutputPath>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GameDir Condition="'$(GameDir)' == ''">$(HOME)/.local/share/Steam/steamapps/common/Super Battle Golf</GameDir>
+    <ManagedDir>$(GameDir)/Super Battle Golf_Data/Managed</ManagedDir>
   </PropertyGroup>
 
   <ItemGroup>
-    <Compile Include="IntroSkipMod.cs" />
+    <Compile Include="IntroSkipPlugin.cs" />
   </ItemGroup>
 
   <ItemGroup>
     <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net472" Version="1.0.3" PrivateAssets="all" />
+    <PackageReference Include="BepInEx.Core" Version="5.4.21" PrivateAssets="all" />
   </ItemGroup>
 
   <ItemGroup>
-    <Reference Include="MelonLoader">
-      <HintPath>/home/meta/.local/share/Steam/steamapps/common/Super Battle Golf/MelonLoader/net35/MelonLoader.dll</HintPath>
-      <Private>false</Private>
-    </Reference>
-    <Reference Include="0Harmony">
-      <HintPath>/home/meta/.local/share/Steam/steamapps/common/Super Battle Golf/MelonLoader/net35/0Harmony.dll</HintPath>
-      <Private>false</Private>
-    </Reference>
     <Reference Include="GameAssembly">
-      <HintPath>/home/meta/.local/share/Steam/steamapps/common/Super Battle Golf/Super Battle Golf_Data/Managed/GameAssembly.dll</HintPath>
+      <HintPath>$(ManagedDir)/GameAssembly.dll</HintPath>
       <Private>false</Private>
     </Reference>
     <Reference Include="SharedAssembly">
-      <HintPath>/home/meta/.local/share/Steam/steamapps/common/Super Battle Golf/Super Battle Golf_Data/Managed/SharedAssembly.dll</HintPath>
+      <HintPath>$(ManagedDir)/SharedAssembly.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine">
+      <HintPath>$(ManagedDir)/UnityEngine.dll</HintPath>
       <Private>false</Private>
     </Reference>
     <Reference Include="UnityEngine.CoreModule">
-      <HintPath>/home/meta/.local/share/Steam/steamapps/common/Super Battle Golf/Super Battle Golf_Data/Managed/UnityEngine.CoreModule.dll</HintPath>
+      <HintPath>$(ManagedDir)/UnityEngine.CoreModule.dll</HintPath>
       <Private>false</Private>
     </Reference>
     <Reference Include="UnityEngine.DirectorModule">
-      <HintPath>/home/meta/.local/share/Steam/steamapps/common/Super Battle Golf/Super Battle Golf_Data/Managed/UnityEngine.DirectorModule.dll</HintPath>
+      <HintPath>$(ManagedDir)/UnityEngine.DirectorModule.dll</HintPath>
       <Private>false</Private>
     </Reference>
   </ItemGroup>
