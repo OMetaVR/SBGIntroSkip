@@ -9,13 +9,13 @@ GitHub:
 Build:
 
 ```bash
-dotnet build "/home/meta/Documents/blank for t3/SBG Intro Skip/SBGIntroSkip.csproj" -c Release
+dotnet build "/path/to/SBG Intro Skip/SBGIntroSkip.csproj" -c Release
 ```
 
 Install:
 
 ```bash
-cp "/home/meta/Documents/blank for t3/SBG Intro Skip/bin/SBGIntroSkip.dll" "/home/meta/.local/share/Steam/steamapps/common/Super Battle Golf/Mods/"
+cp "/path/to/SBG Intro Skip/bin/SBGIntroSkip.dll" "/home/meta/.local/share/Steam/steamapps/common/Super Battle Golf/Mods/"
 ```
 
 Config:
